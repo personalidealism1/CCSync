@@ -1,0 +1,222 @@
+{
+  "sky": {
+    "file": "Expansive Blue Sky.jpg",
+    "author": "Timiadekola",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Expansive_Blue_Sky.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Expansive_Blue_Sky.jpg",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/5/50/Expansive_Blue_Sky.jpg"
+  },
+  "cloud": {
+    "file": "Datacenter Server Racks (22370909788).jpg",
+    "author": "Carl Lender",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Datacenter_Server_Racks_(22370909788).jpg",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Datacenter_Server_Racks_(22370909788).jpg",
+    "localAsset": "assets/cloud.webp",
+    "thumbnail": "assets/cloud-thumb.webp"
+  },
+  "reseller": {
+    "file": "Technician monitoring room at NERSC data center.jpg",
+    "author": "Derrick Coetzee",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Technician_monitoring_room_at_NERSC_data_center.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Technician_monitoring_room_at_NERSC_data_center.jpg",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Technician_monitoring_room_at_NERSC_data_center.jpg",
+    "localAsset": "assets/reseller.webp",
+    "thumbnail": "assets/reseller-thumb.webp"
+  },
+  "centre": {
+    "file": "Racks Amravati Data Center.jpg",
+    "author": "PiDatacenters",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Racks_Amravati_Data_Center.jpg",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Racks_Amravati_Data_Center.jpg",
+    "localAsset": "assets/centre.webp",
+    "thumbnail": "assets/centre-thumb.webp"
+  },
+  "enterprise": {
+    "file": "NCC-Interior.jpg",
+    "author": "USCG Press",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:NCC-Interior.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/NCC-Interior.jpg",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/8/83/NCC-Interior.jpg",
+    "localAsset": "assets/enterprise.webp",
+    "thumbnail": "assets/enterprise-thumb.webp"
+  },
+  "coordination": {
+    "file": "Wikimedia Foundation Servers 2015-88.jpg",
+    "author": "Victor Grigas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers_2015-88.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Wikimedia_Foundation_Servers_2015-88.jpg",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Wikimedia_Foundation_Servers_2015-88.jpg",
+    "localAsset": "assets/coordination.webp",
+    "thumbnail": "assets/coordination-thumb.webp"
+  },
+  "plane": {
+    "file": "Douglas DC-8 72 over clouds.jpg",
+    "author": "NASA / Jim Ross",
+    "license": "NASA public domain (US)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "source": "https://commons.wikimedia.org/wiki/File:Douglas_DC-8_72_over_clouds.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Douglas_DC-8_72_over_clouds.jpg",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Douglas_DC-8_72_over_clouds.jpg",
+    "localAsset": "assets/plane.webp",
+    "thumbnail": "assets/plane-thumb.webp"
+  },
+  "flight": {
+    "file": "Up in the Clouds - May 2019.webm",
+    "author": "RoyKabanlit",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Up_in_the_Clouds_-_May_2019.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Up_in_the_Clouds_-_May_2019.webm",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Douglas_DC-8_72_over_clouds.jpg",
+    "localVideo": "flight.webm",
+    "excerpt": "00:05\u201300:09",
+    "changes": "Silent 4-second excerpt; resized and encoded VP9; displayed monochrome in CSS."
+  },
+  "launch": {
+    "file": "Liftoff in UHD of SpaceX Falcon 9 on CRS-10 Mission.webm",
+    "author": "NASA Kennedy",
+    "license": "NASA public domain (US)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "source": "https://commons.wikimedia.org/wiki/File:Liftoff_in_UHD_of_SpaceX_Falcon_9_on_CRS-10_Mission.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Liftoff_in_UHD_of_SpaceX_Falcon_9_on_CRS-10_Mission.webm",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Douglas_DC-8_72_over_clouds.jpg",
+    "localVideo": "launch.webm",
+    "excerpt": "00:13\u201300:17",
+    "changes": "Silent 4-second excerpt; resized and encoded VP9; displayed monochrome in CSS."
+  },
+  "orbit": {
+    "file": "Earth-solar-array-timelapse.webm",
+    "author": "NASA",
+    "license": "NASA public domain (US)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "source": "https://commons.wikimedia.org/wiki/File:Earth-solar-array-timelapse.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Earth-solar-array-timelapse.webm",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/5/53/Iss-solarpanel.jpg",
+    "alternate": "https://upload.wikimedia.org/wikipedia/commons/3/31/Earth-solar-array-timelapse.webm",
+    "localVideo": "orbit.webm",
+    "excerpt": "00:02\u201300:06",
+    "changes": "Silent 4-second excerpt; resized and encoded VP9; displayed monochrome in CSS."
+  },
+  "solar": {
+    "file": "Iss-solarpanel.jpg",
+    "author": "NASA",
+    "license": "NASA public domain (US)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "source": "https://commons.wikimedia.org/wiki/File:Iss-solarpanel.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Iss-solarpanel.jpg",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/5/53/Iss-solarpanel.jpg",
+    "localAsset": "assets/solar.webp",
+    "thumbnail": "assets/solar-thumb.webp"
+  },
+  "satellite": {
+    "file": "Hubble Space Telescope in Earth Orbit (2024-025).jpg",
+    "author": "NASA",
+    "license": "NASA public domain (US)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hubble_Space_Telescope_in_Earth_Orbit_(2024-025).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Hubble_Space_Telescope_in_Earth_Orbit_(2024-025).jpg",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/5/53/Hubble_Space_Telescope_in_Earth_Orbit_(2024-025).jpg",
+    "localAsset": "assets/satellite.webp",
+    "thumbnail": "assets/satellite-thumb.webp"
+  },
+  "rackfront": {
+    "file": "Front of server racks at NERSC.jpg",
+    "author": "Derrick Coetzee",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Front_of_server_racks_at_NERSC.jpg",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/5/51/Front_of_server_racks_at_NERSC.jpg",
+    "localAsset": "assets/rackfront.webp",
+    "thumbnail": "assets/rackfront-thumb.webp"
+  },
+  "rackdetail": {
+    "file": "Rear of rack at NERSC data center - closeup.jpg",
+    "author": "Derrick Coetzee",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+    "localAsset": "assets/rackdetail.webp",
+    "thumbnail": "assets/rackdetail-thumb.webp"
+  },
+  "earth": {
+    "file": "ISS038-E-42958 - View of Earth.jpg",
+    "author": "NASA / JSC Earth Science and Remote Sensing Unit",
+    "license": "NASA public domain (US)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "source": "https://commons.wikimedia.org/wiki/File:ISS038-E-42958_-_View_of_Earth.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/ISS038-E-42958_-_View_of_Earth.jpg",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/b/ba/ISS038-E-42958_-_View_of_Earth.jpg",
+    "localAsset": "assets/earth.webp",
+    "thumbnail": "assets/earth-thumb.webp"
+  },
+  "liftoff": {
+    "file": "STS-125 Atlantis Liftoff 02.jpg",
+    "author": "NASA",
+    "license": "NASA public domain (US)",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "source": "https://commons.wikimedia.org/wiki/File:STS-125_Atlantis_Liftoff_02.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/STS-125_Atlantis_Liftoff_02.jpg",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/4/4b/STS-125_Atlantis_Liftoff_02.jpg",
+    "localAsset": "assets/liftoff.webp",
+    "thumbnail": "assets/liftoff-thumb.webp"
+  },
+  "nebula": {
+    "file": "NASA.Nebula.cloud.container.JPG",
+    "author": "Gretchen Curtis",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:NASA.Nebula.cloud.container.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/NASA.Nebula.cloud.container.JPG",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/d/da/NASA.Nebula.cloud.container.JPG"
+  },
+  "city": {
+    "file": "Mumbai skyline Carter Road Bandra.jpg",
+    "author": "Wander-earth",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mumbai_skyline_Carter_Road_Bandra.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Mumbai_skyline_Carter_Road_Bandra.jpg",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Mumbai_skyline_Carter_Road_Bandra.jpg",
+    "localAsset": "assets/city.webp",
+    "thumbnail": "assets/city-thumb.webp"
+  },
+  "campus": {
+    "file": "Google data center.jpg",
+    "author": "Lambtron",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_data_center.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Google_data_center.jpg",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/9/95/Google_data_center.jpg",
+    "localAsset": "assets/campus.webp",
+    "thumbnail": "assets/campus-thumb.webp"
+  },
+  "boardroom": {
+    "file": "The boardroom on the 54th floor of TD Centre 2023.jpg",
+    "author": "Canmenwalker",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_boardroom_on_the_54th_floor_of_TD_Centre_2023.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/The_boardroom_on_the_54th_floor_of_TD_Centre_2023.jpg",
+    "poster": "https://upload.wikimedia.org/wikipedia/commons/8/8d/The_boardroom_on_the_54th_floor_of_TD_Centre_2023.jpg",
+    "localAsset": "assets/boardroom.webp",
+    "thumbnail": "assets/boardroom-thumb.webp"
+  }
+}
